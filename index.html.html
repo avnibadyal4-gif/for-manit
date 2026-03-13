@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday Manit!</title>
+    <style>
+        body { 
+            background-color: #1a1a1a; 
+            color: white; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            text-align: center; 
+            margin: 0; 
+            padding: 20px;
+        }
+        .spidey-title {
+            color: #E62429;
+            font-size: 50px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 50px;
+            text-shadow: 2px 2px #005A9C;
+        }
+        #surprise-btn {
+            background-color: #E62429;
+            color: white;
+            border: 4px solid white;
+            padding: 20px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(230, 36, 41, 0.4);
+        }
+        #surprise-btn:hover {
+            background-color: #005A9C;
+            transform: scale(1.1);
+        }
+        #hidden-note {
+            display: none; /* This keeps it hidden until click */
+            background: white;
+            color: #333;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 20px;
+            border-bottom: 10px solid #E62429;
+            line-height: 1.6;
+            font-size: 18px;
+            text-align: left;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .heart { color: #E62429; font-size: 24px; }
+    </style>
+</head>
+<body>
+
+    <h1 class="spidey-title">HAPPY 19TH <br> BIRTHDAY MANIT! 🕸️</h1>
+    
+    <button id="surprise-btn" onclick="showNote()">🕸️ CLICK FOR SURPRISE 🕸️</button>
+
+    <div id="hidden-note">
+        <p>Dear Manit,</p>
+        <p><strong>Happy 19th birthday.</strong> Because I am older and much more experienced than you are, I would like to bestow my wisdom upon you and let you know that <strong>you're the best thing to happen to me</strong> and to all the people who know you.</p>
+        <p>You're my most favorite person in the world and I love you so so so much. If I could make a wish, I would ask for you to be able to see yourself through my eyes so you'd know how special you truly are.</p>
+        <p>Love you soooo much have the best day ever. Happy birthday baby! <span class="heart">❤️</span></p>
+    </div>
+
+    <script>
+        function showNote() {
+            // This is the command that makes the note appear
+            document.getElementById('hidden-note').style.display = 'block';
+            
+            // This hides the button after it's clicked
+            document.getElementById('surprise-btn').style.display = 'none';
+
+            // Simple visual alert just in case
+            alert("Happy Birthday Manit! Check the note below! ❤️");
+        }
+    </script>
+
+</body>
+</html>
